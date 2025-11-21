@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Små Skridt | Angst</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+  <!-- NAVIGATION (same as front page) -->
+  <nav>
+    <a href="index.html">
+      <img class="logo" src="img/logo final.png" alt="logo af sten">
+    </a>
+
+    <button id="menu-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+
+     <!-- Navigation links -->
+    <ul id="menu">
+        <li><a href="index.html">Hjem</a></li>
+        <li><a href="#Hvad døjer du med?">Hvad døjer du med?</a></li>
+        <li><a href="#Råd og Støtte">Råd og Støtte</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION FOR ANXIETY PAGE -->
+  <header class="hero angst-hero">
+    <div class="hero-overlay">
+        <h1>Forstå Angst</h1>
+        <p>Små skridt mod ro i kroppen</p>
+    </div>
+</header>
+
+<main>
+  <!-- More About Anxiety / Top Section -->
+  <section class="more-about-anxiety" aria-labelledby="more-about-title">
+    <h2 id="more-about-title">Hvordan Man Kan Navigere Angst</h2>
+    <p class="reading-time">Reading time ca 5 min</p>
+  </section>
+
+  <!-- Understanding Anxiety Section -->
+  <section class="understanding-anxiety" aria-labelledby="understanding-title">
+    <div class="ua-inner">
+
+      <!-- Left Column: Text -->
+      <article class="ua-text">
+        <h2 id="understanding-title">Forstår Angsten</h2>
+        <p>
+          Angst er en af de mest almindelige psykiske reaktioner, mennesker oplever. De fleste ville prøve at døje med angst på et tidspunkt i deres liv. Men når du står midt i det, kan det føles ekstremt overvældende, uforståeligt og skræmmende. Derfor er det helt naturligt at søge viden og svar.
+          Denne guide giver dig et roligt, trygt overblik over, hvad angst egentlig er, hvorfor den opstår, og hvilke værktøjer der kan hjælpe dig både her og nu og på længere sigt.
+        </p>
+        <p>
+          Angst er i sin kerne en beskyttelsesreaktion. Det er kroppens måde at gøre dig klar til at håndtere noget, den opfatter som en trussel. Du har måske hørt om “kæmp, flygt eller frys responsen”. Det er præcis det som bliver aktiveret, når du mærker angst.
+          Det kan for eksempel vise sig i form af dit hjerte banker hurtigere, du trækker vejret mere overfladisk, tankerne bliver hurtigere og mere kaotiske og kroppen gør sig klar til at “passe på dig”.
+          Selvom den reaktion er skabt for at hjælpe, kan den føles direkte modsat i hverdagen. Især hvis angst dukker op i situationer, som ikke er farlige, men som din krop alligevel mistolker som en trussel.
+        </p>
+      </article>
+
+      <!-- Right Column: Image -->
+      <figure class="ua-image">
+        <img src="img/lavender for page 2.avif" alt="Lavendelplante i naturen, symboliserer ro og afslapning">
+        <figcaption class="sr-only">Lavendelplante</figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+<!-- Top 5 Tips Section -->
+<section class="top-tips" aria-labelledby="top-tips-title">
+  <div class="tips-inner">
+    <h2 id="top-tips-title">Vores Top 5 Tips Til Angsten</h2>
+
+    <ol class="tips-list">
+      <li>
+        <h3>Anerkend og accepter angsten</h3>
+        <p>Prøv ikke at undertrykke angsten. Accepter, at den er der, og at det er en naturlig reaktion.</p>
+      </li>
+      <li>
+        <h3>Brug vejrtrækning og kropslige øvelser</h3>
+        <p>Rolig vejrtrækning og let motion hjælper med at berolige nervesystemet og reducere spændinger.</p>
+      </li>
+      <li>
+        <h3>Strukturer og begræns tankemylder</h3>
+        <p>Skriv bekymringer ned og udfordr negative tanker med realistiske spørgsmål.</p>
+      </li>
+      <li>
+        <h3>Skab tryghed gennem rutiner</h3>
+        <p>Faste rutiner, god søvn og regelmæssige pauser giver hjernen forudsigelighed og ro.</p>
+      </li>
+      <li>
+        <h3>Søg støtte og professionel hjælp</h3>
+        <p>Tal med venner, familie eller en terapeut. Professionelle behandlinger som CBT kan hjælpe effektivt.</p>
+      </li>
+    </ol>
+  </div>
+
+
+  <!--video-->
+  <div class="tips-video">
+  <iframe 
+    src="https://www.youtube.com/embed/pB_qUY1dPrs" 
+    title="Video om angst håndtering" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+
+<!-- Foooter -->
+
+</section>
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <section class="footer-newsletter" aria-labelledby="newsletter-heading">
+      <h3 id="newsletter-heading">Skrive Dig Op Til Vores Nyhedsbrev</h3>
+      <form action="#" method="post" class="newsletter-form">
+        <label for="email">Email address</label>
+        <div class="newsletter-input-group">
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <button type="submit">Subscribe</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Contact & Address -->
+    <section class="footer-contact" aria-labelledby="contact-heading">
+      <h3 id="contact-heading">Kontact Os</h3>
+      <p>Email: <a href="marianne@gmail.com">marianne@gmail.com</a></p>
+      <p>Phone: <a href="tel:+1234567890">+45 42 55 62 13</a></p>
+      <p>Address: 99 stenbækvej, Odense, Danmark</p>
+    </section>
+  </div>
+</section>
+</footer>
+</main>
+</body>
+</html>
+

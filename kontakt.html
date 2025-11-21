@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Små Skridt | Kontakt</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+  <!-- NAVIGATION (same as front page) -->
+  <nav>
+    <a href="index.html">
+      <img class="logo" src="img/logo final.png" alt="logo af sten">
+    </a>
+
+    <button id="menu-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+
+     <!-- Navigation links -->
+    <ul id="menu">
+        <li><a href="index.html">Hjem</a></li>
+        <li><a href="#Hvad døjer du med?">Hvad døjer du med?</a></li>
+        <li><a href="#Råd og Støtte">Råd og Støtte</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION FOR ANXIETY PAGE -->
+  <header class="hero anxiety-hero">
+    <div class="hero-overlay">
+      <h1>Komme i Kontakt</h1>
+      <p>Har du spørgsmål eller ønsker at komme i kontakt? Vi står altid klar til at hjælpe</p>
+    </div>
+  </header>
+</main>
+<!-- Contact Info Section -->
+  <section class="contact-info" aria-labelledby="contact-info-title">
+    <div class="contact-inner">
+      <h2 id="contact-info-title">Vores Kontaktinformationer</h2>
+      <p>Email: <a href="mailto:kontakt@eksempel.dk">kontakt@eksempel.dk</a></p>
+      <p>Telefon: <a href="tel:+4512345678">+45 12 34 56 78</a></p>
+      <p>Adresse: Eksempelgade 12, 1000 København</p>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section class="contact-form-section" aria-labelledby="contact-form-title">
+    <div class="contact-inner">
+      <h2 id="contact-form-title">Kontaktformular</h2>
+      <form>
+        <label for="name">Navn</label>
+        <input type="text" id="name" name="name" placeholder="Indtast dit navn" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Indtast din email" required>
+
+        <label for="message">Besked</label>
+        <textarea id="message" name="message" placeholder="Skriv din besked her..." required></textarea>
+
+        <button type="submit" disabled>Send</button>
+      </form>
+    </div>
+  </section>
+
+<div class="contact-video">
+  <iframe 
+    src="https://www.youtube.com/embed/-bibn6Y7vCk" 
+    title="Video om angst håndtering" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard‑write; encrypted‑media; gyroscope; picture‑in‑picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+
+<!-- Foooter -->
+
+</section>
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <section class="footer-newsletter" aria-labelledby="newsletter-heading">
+      <h3 id="newsletter-heading">Skrive Dig Op Til Vores Nyhedsbrev</h3>
+      <form action="#" method="post" class="newsletter-form">
+        <label for="email">Email address</label>
+        <div class="newsletter-input-group">
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <button type="submit">Subscribe</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Contact & Address -->
+    <section class="footer-contact" aria-labelledby="contact-heading">
+      <h3 id="contact-heading">Kontact Os</h3>
+      <p>Email: <a href="marianne@gmail.com">marianne@gmail.com</a></p>
+      <p>Phone: <a href="tel:+1234567890">+45 42 55 62 13</a></p>
+      <p>Address: 99 stenbækvej, Odense, Danmark</p>
+    </section>
+  </div>
+</section>
+</footer>
+</main>
+</body>
+</html>
